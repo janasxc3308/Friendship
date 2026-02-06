@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Friendship 😊</title>
+
+  <style>
+    body {
+      background: #d6f0ff;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial;
+      margin: 0;
+    }
+    .box {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      text-align: center;
+      width: 90%;
+      max-width: 350px;
+    }
+    button {
+      padding: 12px 25px;
+      font-size: 18px;
+      cursor: pointer;
+      border-radius: 10px;
+    }
+    #poem {
+      margin-top: 20px;
+      color: #2196f3;
+      font-weight: bold;
+      display: none;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>Do you like our friendship? 😊</h2>
+
+  <audio id="song" src="love.mp3"></audio>
+
+  <button onclick="playFriend()">Yes 🤍</button>
+
+  <div id="poem">
+    <p>
+      நீ பேசும் அந்த ஒரு நிமிடம்<br>
+      நாள் முழுக்க சந்தோஷம் 😊<br><br>
+
+      நட்புன்னா என்னன்னு<br>
+      யாராவது கேட்டா<br>
+      உன் பேர்தான் என் பதில் 💙
+    </p>
+  </div>
+</div>
+
+<script>
+  function playFriend() {
+    document.getElementById("song").play();
+    document.getElementById("poem").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
